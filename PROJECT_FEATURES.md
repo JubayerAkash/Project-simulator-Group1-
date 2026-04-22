@@ -1,6 +1,6 @@
 # Implemented Features
-## T-2: Implement User Login Page
-This task involves creating a login form component with email and passw
+## T-1: Implement User Registration
+This task involves creating a registration form component with email and passw
 ord fields, including validation and error handling.
 **Status: Implemented**
 
